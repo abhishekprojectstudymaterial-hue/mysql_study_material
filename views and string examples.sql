@@ -26,7 +26,24 @@ select substr(Name, 8) from company where name="qaclickacademy";
 select substr(Name, 7,5) from company where name="qaclickacademy";
 
 -- replace the value passed as second argument with value passed as third argument
-select replace(name, 'aca', "ccc") from company where name="qaclickacademy";
+select replace(Name, 'Aca', 'c') from company where name="qaclickacademy";
+
+-- return the length of the word in particular row
+select length(Name) from company; 
+select length(Name) from company  where name="qaclickacademy";
+
+-- trim i.e. will trim the white space before start and end of string
+Select  trim('         king   ');
+
+-- how to get the firt three or four value of column 
+select Name from company limit 3;
+
+
+
+
+
+
+
 
 
 
